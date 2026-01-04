@@ -1,0 +1,76 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Android related
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/**/android/**/*.class
+**/android/**/android/**/*.dex
+**/android/**/android/**/R.class
+**/android/**/android/**/R$*.class
+**/android/**/android/**/BuildConfig.class
+**/android/**/android/**/*.apk
+**/android/**/android/**/*.ap_
+**/android/**/android/**/*.aab
+**/android/**/android/**/output.json
+**/android/**/android/**/*.jar
+**/android/**/android/**/*.aar
+**/android/**/android/**/flutter_assets/**
+
+# Explicit Build Directories
+android/build/
+android/app/build/
+build/
+.gradle/
+
+# Binaries
+*.apk
+*.aab
+*.jar
+*.so
+*.dylib
+*.dll
+*.obj
+*.exe
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Exceptions to above rules.
+!/android/app/src/main/assets/**
+!/assets/**

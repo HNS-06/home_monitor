@@ -1,0 +1,39 @@
+name: energy_optimizer
+description: AI-based Energy Consumption Optimizer
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # cupertino_icons: ^1.0.6
+  # firebase_core: ^2.24.2
+  # firebase_auth: ^4.15.1
+  # cloud_firestore: ^4.15.0
+  # firebase_messaging: ^14.7.11
+  # provider: ^6.0.5
+  # syncfusion_flutter_charts: ^23.2.10
+  fl_chart: ^0.64.0
+  intl: ^0.18.1
+  http: ^0.13.6
+  animations: ^2.0.7
+  shimmer: ^3.0.0
+  smooth_page_indicator: ^1.1.0
+  percent_indicator: ^4.2.3
+  curved_navigation_bar: ^1.0.3
+  # weather: ^2.0.2
+  syncfusion_flutter_charts: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/images/
